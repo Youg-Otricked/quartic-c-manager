@@ -211,7 +211,7 @@ current: null
         out << qcmPath << "\n";
         std::cout << "Added ~/.qcm/bin to PATH\n";
     }
-    std::filesystem::rename(getExecutablePath(), home + "/.qcm/bin/qcm");
+    std::filesystem::copy(getExecutablePath(), home + "/.qcm/bin/qcm");
     std::cout << "Run: source " << rcFile << "\n";
 }
 void help(char** args, int argc) {
